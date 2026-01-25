@@ -8,14 +8,15 @@ const isDeleteAccountModal = ref(false);
     <button @click="isLogOutModal = true" class="p-4 shadow-2xl border m-5">
       Logout
     </button>
-    <LogOutModal v-model="isLogOutModal" v-show="isLogOutModal" />
 
     <button
-      @click="isDeleteAccountModal = true"
       class="p-4 shadow-2xl border m-5"
+      @click="isDeleteAccountModal = true"
     >
       Delete Account
     </button>
+
+    <LogOutModal v-model:is-open="isLogOutModal" v-show="isLogOutModal" />
     <DeleteAccountModal
       v-model="isDeleteAccountModal"
       v-show="isDeleteAccountModal"
