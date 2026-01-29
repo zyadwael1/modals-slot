@@ -16,6 +16,7 @@ const isDeleteAccountModal = ref(false);
       Delete Account
     </button>
 
+    <CommonButton label="normal text">pipi pepo</CommonButton>
     <LogOutModal v-model:is-open="isLogOutModal" v-show="isLogOutModal" />
     <DeleteAccountModal
       v-model="isDeleteAccountModal"
